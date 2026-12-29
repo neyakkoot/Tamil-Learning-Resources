@@ -2,6 +2,8 @@
 
 தமிழ் வழிக் கற்றல் மற்றும் திறன் மேம்பாட்டுக்கான 8 PDF வழிகாட்டிகள்.
 
+https://neyakkoot.github.io/Tamil-Learning-Resources/tamil-learning-portal/
+
 ## இணையதளம்
 GitHub Pages மூலம் வெளியிடலாம்.
 
