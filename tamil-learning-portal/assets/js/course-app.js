@@ -13,7 +13,7 @@
  function renderNav(){nav.innerHTML=course.units.map((u,i)=>'<button class="unit-button '+(i===active?'active':'')+'" data-index="'+i+'"><span>'+String(i+1).padStart(2,"0")+'</span>'+u.title+'</button>').join("");}
  function renderUnit(){
   const u=course.units[active];
-  document.getElementById("unitLabel").textContent="UNIT "+String(active+1).padStart(2,"0");
+  document.getElementById("unitLabel").textContent=(course.sectionLabel||"அலகு")+" "+String(active+1).padStart(2,"0");
   document.getElementById("unitTitle").textContent=u.title;
   document.getElementById("unitSyllabus").textContent=u.syllabus;
   document.getElementById("unitNum").textContent=String(active+1).padStart(2,"0");
